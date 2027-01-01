@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="سياسة خصوصية تطبيق KickOff — Privacy Policy for the KickOff football app." />
+<link rel="icon" href="data:," />
+<title>KickOff — سياسة الخصوصية | Privacy Policy</title>
+<style>
+  :root{
+    --bg:#060f0a;
+    --bg2:#0a1a10;
+    --panel:#0d2014;
+    --panel2:#102619;
+    --line:rgba(201,162,39,.22);
+    --line-soft:rgba(232,230,223,.10);
+    --gold:#c9a227;
+    --gold-bright:#e3bc3f;
+    --gold-deep:#9a7b1a;
+    --text:#ece9e0;
+    --muted:#b6bdb2;
+    --faint:#8b958a;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 480px at 50% -180px, rgba(201,162,39,.10), transparent 62%),
+      linear-gradient(180deg, var(--bg2) 0, var(--bg) 340px);
+    color:var(--text);
+    font-family:"Segoe UI", Tahoma, "Noto Kufi Arabic", "Noto Sans Arabic", Arial, sans-serif;
+    font-size:16.5px;
+    line-height:1.85;
+    padding-bottom:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+  }
+  .wrap{max-width:840px;margin:0 auto;padding:0 20px 72px}
+
+  /* ---------- header ---------- */
+  header{padding:44px 0 8px;text-align:center}
+  .wordmark{
+    font-size:44px;font-weight:800;font-style:italic;letter-spacing:.5px;line-height:1;
+    direction:ltr;unicode-bidi:isolate;
+  }
+  .wordmark .off{color:var(--gold-bright)}
+  .wordmark .ball{
+    display:inline-block;width:.62em;height:.62em;border-radius:50%;
+    border:2.5px solid var(--gold-bright);vertical-align:-.04em;margin:0 .02em;
+    background:
+      radial-gradient(circle at 50% 50%, var(--gold-bright) 0 26%, transparent 27%),
+      conic-gradient(from 18deg, transparent 0 12%, rgba(227,188,63,.55) 12% 20%, transparent 20% 32%, rgba(227,188,63,.55) 32% 40%, transparent 40% 52%, rgba(227,188,63,.55) 52% 60%, transparent 60% 72%, rgba(227,188,63,.55) 72% 80%, transparent 80% 92%, rgba(227,188,63,.55) 92% 100%);
+  }
+  h1{font-size:30px;margin:18px 0 4px;font-weight:700;line-height:1.4}
+  .effective{color:var(--muted);margin:0;font-size:15px}
+  .effective b{color:var(--gold-bright);font-weight:600}
+  .rule{
+    height:1px;margin:30px auto 0;max-width:560px;
+    background:linear-gradient(90deg, transparent, var(--gold) 30%, var(--gold) 70%, transparent);
+    opacity:.75;
+  }
+  .langbar{display:flex;justify-content:center;margin:26px 0 6px}
+  .langswitch{
+    display:inline-flex;border:1px solid var(--line);border-radius:999px;
+    background:rgba(13,32,20,.7);padding:4px;gap:4px;
+  }
+  .langswitch button{
+    appearance:none;border:0;cursor:pointer;background:transparent;color:var(--muted);
+    font:inherit;font-size:15px;font-weight:600;padding:8px 26px;border-radius:999px;
+    min-height:42px;min-width:118px;transition:background .18s,color .18s;
+  }
+  .langswitch button[aria-pressed="true"]{
+    background:linear-gradient(180deg,var(--gold-bright),var(--gold-deep));color:#141003;
+  }
+  .langswitch button:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
+
+  /* ---------- summary ---------- */
+  .summary{
+    margin:30px 0 8px;border:1px solid var(--line);border-radius:16px;
+    background:linear-gradient(180deg,var(--panel2),var(--panel));
+    padding:22px 26px 14px;
+  }
+  .summary h2{margin:0 0 10px;font-size:19px;color:var(--gold-bright);font-weight:700}
+  .summary ul{margin:0;padding:0;list-style:none}
+  .summary li{
+    padding:7px 0 7px 0;border-top:1px solid var(--line-soft);
+    display:flex;gap:12px;align-items:flex-start;
+  }
+  .summary li:first-child{border-top:0}
+  .summary .tick{
+    flex:0 0 auto;width:22px;height:22px;margin-top:5px;border-radius:50%;
+    border:1px solid var(--gold);color:var(--gold-bright);
+    display:grid;place-items:center;font-size:13px;line-height:1;
+  }
+
+  /* ---------- contents ---------- */
+  nav.toc{margin:26px 0 4px}
+  nav.toc .toc-title{font-size:13.5px;color:var(--faint);margin:0 0 10px;font-weight:600}
+  nav.toc ol{
+    list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;counter-reset:toc;
+  }
+  nav.toc a{
+    display:inline-flex;align-items:center;gap:8px;min-height:38px;
+    padding:5px 14px;border:1px solid var(--line-soft);border-radius:999px;
+    color:var(--muted);text-decoration:none;font-size:14px;line-height:1.5;
+    transition:border-color .18s,color .18s;
+  }
+  nav.toc a:hover{border-color:var(--gold);color:var(--text)}
+  nav.toc a .n{color:var(--gold);font-weight:700;font-size:13px}
+
+  /* ---------- sections ---------- */
+  section{margin-top:40px;scroll-margin-top:18px}
+  section h2{
+    font-size:21px;font-weight:700;margin:0 0 12px;line-height:1.55;
+    display:flex;align-items:baseline;gap:12px;
+  }
+  section h2 .num{
+    color:var(--gold);font-size:15px;font-weight:700;flex:0 0 auto;
+    border:1px solid var(--line);border-radius:8px;padding:1px 9px;line-height:1.7;
+  }
+  section p{margin:0 0 12px;color:var(--text)}
+  section ul{margin:0 0 12px;padding-inline-start:22px}
+  section li{margin-bottom:7px}
+  section li::marker{color:var(--gold)}
+  .muted{color:var(--muted)}
+  strong{color:#fff;font-weight:650}
+  a{color:var(--gold-bright);text-decoration:none;border-bottom:1px dotted rgba(227,188,63,.5)}
+  a:hover{border-bottom-style:solid}
+  .ltr{direction:ltr;unicode-bidi:isolate}
+
+  /* sources table -> stacked rows */
+  .sources{border:1px solid var(--line-soft);border-radius:14px;overflow:hidden;margin:14px 0 16px}
+  .sources .row{
+    display:grid;grid-template-columns:190px 1fr;gap:6px 22px;
+    padding:13px 18px;background:rgba(13,32,20,.45);
+  }
+  .sources .row + .row{border-top:1px solid var(--line-soft)}
+  .sources .who{font-weight:650;color:#fff}
+  .sources .who small{display:block;color:var(--faint);font-weight:400;font-size:13px;direction:ltr;unicode-bidi:isolate;text-align:start}
+  .sources .what{color:var(--muted)}
+  @media (max-width:620px){
+    .sources .row{grid-template-columns:1fr;gap:2px}
+    .wordmark{font-size:38px}
+    h1{font-size:26px}
+    body{font-size:16px}
+    .summary{padding:18px 18px 10px}
+  }
+
+  .contact-card{
+    border:1px solid var(--line);border-radius:16px;text-align:center;
+    background:linear-gradient(180deg,var(--panel2),var(--panel));
+    padding:26px 22px;margin-top:16px;
+  }
+  .contact-card .mail{
+    display:inline-block;margin-top:6px;font-size:19px;font-weight:700;
+    direction:ltr;unicode-bidi:isolate;padding:6px 4px;
+  }
+  footer{
+    margin-top:56px;padding-top:22px;border-top:1px solid var(--line-soft);
+    text-align:center;color:var(--faint);font-size:14px;line-height:1.8;
+  }
+  footer .wm{font-weight:800;font-style:italic;color:var(--muted);direction:ltr;unicode-bidi:isolate}
+  footer .wm .off{color:var(--gold)}
+
+  [hidden]{display:none !important}
+
+  @media print{
+    body{background:#fff;color:#111}
+    .langbar,nav.toc{display:none}
+    .summary,.contact-card,.sources .row{background:#fff}
+    section p,.sources .what,.muted,.effective{color:#222}
+    strong,.sources .who{color:#000}
+    h1,section h2{color:#000}
+    .wordmark{color:#000}
+    a{color:#7a5d00}
+    [hidden]{display:none !important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="wordmark" aria-label="KickOff">Kick<span class="off"><span class="ball" aria-hidden="true"></span>ff</span></div>
+    <h1 id="page-title">سياسة الخصوصية</h1>
+    <p class="effective" id="effective-line">تاريخ السريان: <b>1 يناير 2027</b></p>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="langbar">
+      <div class="langswitch" role="group" aria-label="Language / اللغة">
+        <button type="button" id="btn-ar" aria-pressed="true">العربية</button>
+        <button type="button" id="btn-en" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================= العربية ======================= -->
+  <main id="lang-ar" lang="ar" dir="rtl">
+
+    <div class="summary">
+      <h2>باختصار</h2>
+      <ul>
+        <li><span class="tick" aria-hidden="true">✓</span><span>لا يطلب KickOff إنشاء حساب، ولا كلمة مرور، وليس لدينا خوادم خاصة نجمع عليها بياناتك.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span>تفضيلاتك وتوقعاتك وفرقك المفضلة ورقم فريق الفانتازي الذي تدخله تُحفظ <strong>على جهازك فقط</strong>.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span>لا إعلانات حاليًا، ولا أدوات تتبّع أو تحليلات، ولا نبيع بياناتك لأي جهة.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span>يتصل التطبيق بمصادر خارجية لجلب النتائج والأخبار والصور، وقد تصلها بيانات شبكة معتادة مثل عنوان IP ضمن تلك الطلبات.</span></li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="محتويات السياسة">
+      <p class="toc-title">محتويات السياسة</p>
+      <ol>
+        <li><a href="#ar-1"><span class="n">1</span>من نحن</a></li>
+        <li><a href="#ar-2"><span class="n">2</span>لا حسابات ولا خوادم خاصة</a></li>
+        <li><a href="#ar-3"><span class="n">3</span>ما يُحفظ على جهازك</a></li>
+        <li><a href="#ar-4"><span class="n">4</span>المصادر الخارجية</a></li>
+        <li><a href="#ar-5"><span class="n">5</span>الإشعارات والأذونات</a></li>
+        <li><a href="#ar-6"><span class="n">6</span>ما لا نجمعه</a></li>
+        <li><a href="#ar-7"><span class="n">7</span>المشاركة بيدك</a></li>
+        <li><a href="#ar-8"><span class="n">8</span>الحذف والتحكم</a></li>
+        <li><a href="#ar-9"><span class="n">9</span>الأطفال</a></li>
+        <li><a href="#ar-10"><span class="n">10</span>الأمان</a></li>
+        <li><a href="#ar-11"><span class="n">11</span>تغييرات السياسة</a></li>
+        <li><a href="#ar-12"><span class="n">12</span>التواصل</a></li>
+      </ol>
+    </nav>
+
+    <section id="ar-1">
+      <h2><span class="num">1</span>من نحن</h2>
+      <p>تطبيق <strong>KickOff</strong> تطبيق لمتابعة مباريات كرة القدم ونتائجها وأخبارها وألعاب التوقعات والفانتازي، يطوّره وينشره <strong>KickOff Football</strong>. توضّح هذه السياسة ما يجمعه التطبيق فعليًا، وما يبقى على جهازك، وما يصل إلى المصادر الخارجية التي يجلب منها البيانات.</p>
+    </section>
+
+    <section id="ar-2">
+      <h2><span class="num">2</span>لا حسابات ولا خوادم خاصة بنا</h2>
+      <p>لا يحتاج KickOff إلى إنشاء حساب أو تسجيل دخول أو كلمة مرور، ولا نشغّل خوادم خاصة نتلقى عليها بياناتك الشخصية أو نخزّنها. يتصل التطبيق مباشرة من جهازك بالمصادر الخارجية المذكورة في القسم 4 لجلب النتائج والأخبار والصور وبيانات الفانتازي.</p>
+    </section>
+
+    <section id="ar-3">
+      <h2><span class="num">3</span>ما يُحفظ على جهازك فقط</h2>
+      <p>يخزّن التطبيق البيانات التالية محليًا داخل مساحة تخزينه الخاصة على هاتفك، ولا تُرسل إلينا:</p>
+      <ul>
+        <li><strong>التفضيلات والإعدادات:</strong> اللغة، والمظهر، وترتيب البطولات، وإعدادات التنبيهات ووضع توفير البيانات.</li>
+        <li><strong>المفضلة والمتابعة:</strong> الفرق والبطولات التي تختار متابعتها.</li>
+        <li><strong>تقدّمك في الألعاب:</strong> توقعاتك، وأصواتك، ومجموعات التحدي مع الأصدقاء، ونقاطك في ألعاب التوقعات والفانتازي.</li>
+        <li><strong>ملف اللاعب:</strong> اسم اللاعب الذي تختاره، وبريد إلكتروني أو رقم هاتف <em>اختياري</em> إن أدخلته في ملفك؛ يبقى على جهازك ولا يُرسل إلى أي جهة من التطبيق.</li>
+        <li><strong>ربط الفانتازي:</strong> رقم فريقك في فانتازي الدوري الإنجليزي (Fantasy Premier League) واسم الفريق والمنافسون الذين تتابعهم، إن اخترت الربط. <strong>لا نطلب كلمة مرور الفانتازي أبدًا</strong>، ويعتمد الربط على الرقم فقط.</li>
+        <li><strong>سجل التنبيهات:</strong> الإشعارات التي عرضها التطبيق على جهازك.</li>
+        <li><strong>سجل الأعطال المحلي:</strong> عند حدوث عطل غير متوقع، يُحفظ تقرير تقني (وقت العطل وتفاصيله البرمجية) على جهازك فقط، ويمكنك عرضه أو مشاركته بنفسك من الإعدادات إن أردت؛ لا يُرسل تلقائيًا إلى أي مكان.</li>
+      </ul>
+    </section>
+
+    <section id="ar-4">
+      <h2><span class="num">4</span>المصادر الخارجية وما يصلها</h2>
+      <p>لجلب البيانات الرياضية يرسل التطبيق طلبات شبكة مباشرة من جهازك إلى المصادر التالية. وكأي اتصال بالإنترنت، قد تتلقى هذه المصادر <strong>عنوان IP</strong> الخاص باتصالك ومعلومات تقنية عامة عن الطلب (مثل نوع الجهاز ونظام التشغيل ضمن ترويسة الطلب)، وقد تسجّلها وفق سياسات الخصوصية الخاصة بها. لا نرسل إلى هذه المصادر اسمك أو بريدك أو رقم هاتفك أو توقعاتك.</p>
+      <div class="sources">
+        <div class="row">
+          <div class="who">LiveScore<small>livescore.com</small></div>
+          <div class="what">نتائج المباريات وجداولها وإحصاءاتها وشعارات الفرق.</div>
+        </div>
+        <div class="row">
+          <div class="who">ESPN<small>espn.com</small></div>
+          <div class="what">بيانات مباريات وتعليق مباشر وإحصاءات وشعارات بطولات لبعض المسابقات.</div>
+        </div>
+        <div class="row">
+          <div class="who">365Scores<small>365scores.com</small></div>
+          <div class="what">بيانات مباريات وصور لاعبين وفرق لبعض المسابقات.</div>
+        </div>
+        <div class="row">
+          <div class="who">سكاي نيوز عربية<small>skynewsarabia.com</small></div>
+          <div class="what">الأخبار الرياضية عبر موجز الأخبار الخاص بها.</div>
+        </div>
+        <div class="row">
+          <div class="who">TheSportsDB<small>thesportsdb.com</small></div>
+          <div class="what">شعارات فرق وصور لاعبين.</div>
+        </div>
+        <div class="row">
+          <div class="who">Fantasy Premier League<small>fantasy.premierleague.com</small></div>
+          <div class="what">بيانات الفانتازي الرسمية. إذا ربطت فريقك، يُرسل رقم فريقك إلى هذا المصدر ضمن طلب جلب بيانات فريقك، لأنه الرقم الذي تُعرَّف به بيانات الفريق لديهم.</div>
+        </div>
+        <div class="row">
+          <div class="who">YouTube وFacebook<small>youtube.com · facebook.com</small></div>
+          <div class="what">ملخصات المباريات: لا تُفتح إلا عندما تضغط أنت على رابط الملخص، فيُفتح في تطبيق أو موقع تلك الجهة وتسري عندها سياساتها.</div>
+        </div>
+        <div class="row">
+          <div class="who">GitHub<small>github.com</small></div>
+          <div class="what">التحقق من توفر إصدار أحدث من التطبيق.</div>
+        </div>
+      </div>
+      <p class="muted">هذه المصادر جهات مستقلة عنا، وتخضع معالجتها للبيانات لسياسات الخصوصية الخاصة بكل منها. كما أن أسماء الفرق والبطولات والشعارات والصور المعروضة ملك لأصحابها.</p>
+    </section>
+
+    <section id="ar-5">
+      <h2><span class="num">5</span>الإشعارات والنافذة العائمة والأذونات</h2>
+      <ul>
+        <li><strong>الإشعارات اختيارية:</strong> لا تعمل إلا بعد منحك إذن الإشعارات واختيارك ما تريد التنبيه عنه (مثل أهداف فريقك المفضل أو مواعيد الفانتازي). تُولَّد الإشعارات على جهازك نفسه؛ يتحقق التطبيق دوريًا من النتائج ويعرض التنبيه محليًا، دون خدمة إشعارات خارجية تجمع بياناتك.</li>
+        <li><strong>النافذة العائمة اختيارية:</strong> نافذة النتيجة المباشرة فوق التطبيقات الأخرى لا تعمل إلا بإذن خاص تمنحه من إعدادات أندرويد، ويمكنك إيقافها في أي وقت.</li>
+        <li><strong>إعادة التشغيل:</strong> يستخدم التطبيق إذن بدء التشغيل بعد إعادة تشغيل الهاتف لاستعادة تنبيهاتك التي اخترتها فقط.</li>
+        <li><strong>الاهتزاز:</strong> قد يهتز الهاتف مع بعض التنبيهات وفق إعدادات جهازك.</li>
+        <li><strong>لا نطلب</strong> إذن الموقع الجغرافي، ولا جهات الاتصال، ولا الكاميرا، ولا الميكروفون، ولا الوصول إلى ملفاتك أو صورك.</li>
+      </ul>
+    </section>
+
+    <section id="ar-6">
+      <h2><span class="num">6</span>ما لا نجمعه</h2>
+      <ul>
+        <li><strong>لا إعلانات حاليًا:</strong> لا يعرض التطبيق إعلانات، ولا يستخدم المعرّف الإعلاني لجهازك، ولا أي أدوات تتبّع إعلاني.</li>
+        <li><strong>لا تحليلات ولا تتبّع:</strong> لا نستخدم أدوات تحليل استخدام أو تتبّع سلوك داخل التطبيق.</li>
+        <li><strong>لا بيع للبيانات:</strong> لا نبيع بياناتك الشخصية ولا نؤجّرها لأي جهة.</li>
+        <li><strong>لا موقع جغرافي</strong> ولا بيانات حساسة من أي نوع.</li>
+      </ul>
+      <p>إذا تغيّر أيٌّ من ذلك مستقبلًا — كإضافة إعلانات أو حسابات اختيارية — سنحدّث هذه السياسة ونعلن التغيير قبل تفعيله أو عند تفعيله، كما في القسم 11.</p>
+    </section>
+
+    <section id="ar-7">
+      <h2><span class="num">7</span>المشاركة التي تتم بيدك</h2>
+      <p>بعض الميزات تعمل بمشاركة تختارها أنت عبر قائمة المشاركة في أندرويد، ولا تتم أي مشاركة دون ضغطك على زر المشاركة:</p>
+      <ul>
+        <li><strong>نسخة تقدّمك الاحتياطية:</strong> كود تنشئه بنفسك لحفظ تقدّمك واستعادته على هاتف آخر. يشمل هذا الكود ملف اللاعب (الاسم والبريد أو الرقم الاختياري إن أدخلته) وتوقعاتك ومجموعاتك وإعداداتك ذات الصلة؛ فعامله كبياناتك الخاصة ولا تنشره علنًا.</li>
+        <li><strong>دعوات التحدي:</strong> رموز وروابط دعوة لمجموعات التحدي مع الأصدقاء تشاركها مع من تختار.</li>
+        <li><strong>صور النتائج وسجل الأعطال:</strong> إن اخترت مشاركتها بنفسك.</li>
+      </ul>
+    </section>
+
+    <section id="ar-8">
+      <h2><span class="num">8</span>الاحتفاظ بالبيانات وحذفها وتحكّمك</h2>
+      <ul>
+        <li>تبقى البيانات المحلية على جهازك حتى تحذفها أنت.</li>
+        <li><strong>لحذف كل شيء:</strong> من إعدادات أندرويد ← التطبيقات ← KickOff ← التخزين ← مسح البيانات، أو بإلغاء تثبيت التطبيق. وبما أنه لا حساب لديك عندنا، فلا يوجد حساب يُحذف من طرفنا.</li>
+        <li>يمكنك فكّ ربط فريق الفانتازي من داخل التطبيق في أي وقت، وإيقاف الإشعارات أو النافذة العائمة من إعدادات التطبيق أو أندرويد.</li>
+        <li>لأي سؤال عن بياناتك راسلنا على البريد في القسم 12.</li>
+      </ul>
+    </section>
+
+    <section id="ar-9">
+      <h2><span class="num">9</span>الأطفال</h2>
+      <p>KickOff محتوى رياضي عام، وليس موجّهًا للأطفال دون 13 عامًا. وبما أن التطبيق لا يجمع بيانات شخصية على خوادم خاصة بنا، فنحن لا نجمع عن علم بيانات شخصية من الأطفال. إذا كنت وليّ أمر وتعتقد أن طفلك شارك بيانات عبر كود نسخة احتياطية أو دعوة تحدٍّ، فراسلنا وسنساعدك.</p>
+    </section>
+
+    <section id="ar-10">
+      <h2><span class="num">10</span>الأمان</h2>
+      <p>تتم اتصالات التطبيق بالمصادر الخارجية عبر اتصالات مشفّرة (HTTPS)، وتُحفظ البيانات المحلية داخل مساحة التخزين الخاصة بالتطبيق التي يحميها نظام أندرويد من وصول التطبيقات الأخرى. ومع ذلك لا توجد وسيلة نقل أو تخزين آمنة بنسبة 100%، لذا ننصحك بحماية هاتفك بقفل شاشة والحفاظ على سرية كود نسختك الاحتياطية.</p>
+    </section>
+
+    <section id="ar-11">
+      <h2><span class="num">11</span>تغييرات هذه السياسة</h2>
+      <p>قد نحدّث هذه السياسة عند إضافة ميزات جديدة أو تغيير طريقة عمل التطبيق. عندها نغيّر تاريخ السريان أعلى الصفحة، وإذا كان التغيير جوهريًا — مثل إضافة إعلانات أو حسابات — سننبّه إليه داخل التطبيق أيضًا. استمرارك في استخدام التطبيق بعد سريان التحديث يعني قبولك السياسة المحدّثة.</p>
+    </section>
+
+    <section id="ar-12">
+      <h2><span class="num">12</span>التواصل</h2>
+      <p>لأي سؤال أو طلب يتعلق بالخصوصية، راسلنا وسنرد عليك:</p>
+      <div class="contact-card">
+        <div class="muted">KickOff Football</div>
+        <a class="mail" href="mailto:eng.mahmod.eg@gmail.com">eng.mahmod.eg@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= English ======================= -->
+  <main id="lang-en" lang="en" dir="ltr" hidden>
+
+    <div class="summary">
+      <h2>In short</h2>
+      <ul>
+        <li><span class="tick" aria-hidden="true">✓</span><span>KickOff needs no account and no password, and we run no servers of our own that collect your data.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span>Your preferences, predictions, favourite teams and the fantasy team ID you enter stay <strong>on your device only</strong>.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span>No ads at present, no tracking or analytics tools, and we never sell your data.</span></li>
+        <li><span class="tick" aria-hidden="true">✓</span><span>The app connects to external sources for scores, news and images; those sources may receive standard network data such as your IP address within those requests.</span></li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="Policy contents">
+      <p class="toc-title">Contents</p>
+      <ol>
+        <li><a href="#en-1"><span class="n">1</span>Who we are</a></li>
+        <li><a href="#en-2"><span class="n">2</span>No accounts, no servers</a></li>
+        <li><a href="#en-3"><span class="n">3</span>Stored on your device</a></li>
+        <li><a href="#en-4"><span class="n">4</span>External sources</a></li>
+        <li><a href="#en-5"><span class="n">5</span>Notifications &amp; permissions</a></li>
+        <li><a href="#en-6"><span class="n">6</span>What we don't collect</a></li>
+        <li><a href="#en-7"><span class="n">7</span>Sharing you control</a></li>
+        <li><a href="#en-8"><span class="n">8</span>Deletion &amp; control</a></li>
+        <li><a href="#en-9"><span class="n">9</span>Children</a></li>
+        <li><a href="#en-10"><span class="n">10</span>Security</a></li>
+        <li><a href="#en-11"><span class="n">11</span>Changes</a></li>
+        <li><a href="#en-12"><span class="n">12</span>Contact</a></li>
+      </ol>
+    </nav>
+
+    <section id="en-1">
+      <h2><span class="num">1</span>Who we are</h2>
+      <p><strong>KickOff</strong> is an app for following football matches, results and news, with prediction and fantasy games. It is developed and published by <strong>KickOff Football</strong>. This policy explains what the app actually collects, what stays on your device, and what reaches the external sources it fetches data from.</p>
+    </section>
+
+    <section id="en-2">
+      <h2><span class="num">2</span>No accounts and no servers of our own</h2>
+      <p>KickOff requires no account, sign-in or password, and we operate no servers of our own that receive or store your personal data. The app connects directly from your device to the external sources listed in section 4 to fetch scores, news, images and fantasy data.</p>
+    </section>
+
+    <section id="en-3">
+      <h2><span class="num">3</span>What is stored on your device only</h2>
+      <p>The app stores the following locally, inside its private storage on your phone. It is not sent to us:</p>
+      <ul>
+        <li><strong>Preferences and settings:</strong> language, theme, competition order, alert settings and data-saver options.</li>
+        <li><strong>Favourites:</strong> the teams and competitions you choose to follow.</li>
+        <li><strong>Your game progress:</strong> predictions, votes, friends-challenge groups, and your points in the prediction and fantasy games.</li>
+        <li><strong>Player profile:</strong> the player name you choose, and an <em>optional</em> email address or phone number if you enter one in your profile; it stays on your device and the app sends it nowhere.</li>
+        <li><strong>Fantasy link:</strong> your Fantasy Premier League team ID, team name and the rivals you follow, if you choose to link your team. <strong>We never ask for your fantasy password</strong>; linking works with the team ID alone.</li>
+        <li><strong>Notification log:</strong> the alerts the app has shown on your device.</li>
+        <li><strong>Local crash log:</strong> if the app crashes unexpectedly, a technical report (time and program details) is kept on your device only. You can view or share it yourself from Settings; it is never sent automatically.</li>
+      </ul>
+    </section>
+
+    <section id="en-4">
+      <h2><span class="num">4</span>External sources and what reaches them</h2>
+      <p>To fetch sports data, the app sends network requests directly from your device to the sources below. As with any internet connection, these sources may receive your connection's <strong>IP address</strong> and general technical information about the request (such as device type and operating system in the request header), and may log it under their own privacy policies. We do not send them your name, email, phone number or predictions.</p>
+      <div class="sources">
+        <div class="row">
+          <div class="who">LiveScore<small>livescore.com</small></div>
+          <div class="what">Match scores, fixtures, statistics and team badges.</div>
+        </div>
+        <div class="row">
+          <div class="who">ESPN<small>espn.com</small></div>
+          <div class="what">Match data, live commentary, statistics and competition logos for some competitions.</div>
+        </div>
+        <div class="row">
+          <div class="who">365Scores<small>365scores.com</small></div>
+          <div class="what">Match data and player/team images for some competitions.</div>
+        </div>
+        <div class="row">
+          <div class="who">Sky News Arabia<small>skynewsarabia.com</small></div>
+          <div class="what">Sports news via its news feed.</div>
+        </div>
+        <div class="row">
+          <div class="who">TheSportsDB<small>thesportsdb.com</small></div>
+          <div class="what">Team badges and player images.</div>
+        </div>
+        <div class="row">
+          <div class="who">Fantasy Premier League<small>fantasy.premierleague.com</small></div>
+          <div class="what">Official fantasy data. If you link your team, your team ID is sent to this source as part of the request for your team's data, because that ID is how they identify the team.</div>
+        </div>
+        <div class="row">
+          <div class="who">YouTube &amp; Facebook<small>youtube.com · facebook.com</small></div>
+          <div class="what">Match highlights: opened only when you tap a highlights link, in that provider's app or website, under their policies.</div>
+        </div>
+        <div class="row">
+          <div class="who">GitHub<small>github.com</small></div>
+          <div class="what">Checking whether a newer version of the app is available.</div>
+        </div>
+      </div>
+      <p class="muted">These sources are independent of us, and their handling of data is governed by each provider's own privacy policy. Team and competition names, badges and images shown in the app belong to their respective owners.</p>
+    </section>
+
+    <section id="en-5">
+      <h2><span class="num">5</span>Notifications, floating window and permissions</h2>
+      <ul>
+        <li><strong>Notifications are optional:</strong> they work only after you grant the notification permission and choose what to be alerted about (such as your favourite team's goals or fantasy deadlines). Alerts are generated on your device itself: the app periodically checks results and shows the notification locally, with no external push service collecting your data.</li>
+        <li><strong>The floating window is optional:</strong> the live-score pop-up over other apps works only with a special permission you grant in Android settings, and you can turn it off at any time.</li>
+        <li><strong>Restart:</strong> the app uses the boot permission only to restore the alerts you chose after your phone restarts.</li>
+        <li><strong>Vibration:</strong> your phone may vibrate with some alerts, according to your device settings.</li>
+        <li><strong>We do not request</strong> location, contacts, camera, microphone, or access to your files or photos.</li>
+      </ul>
+    </section>
+
+    <section id="en-6">
+      <h2><span class="num">6</span>What we do not collect</h2>
+      <ul>
+        <li><strong>No ads at present:</strong> the app shows no advertising, does not use your device's advertising ID, and contains no ad-tracking tools.</li>
+        <li><strong>No analytics or tracking:</strong> we use no usage-analytics or behaviour-tracking tools in the app.</li>
+        <li><strong>No sale of data:</strong> we do not sell or rent your personal data to anyone.</li>
+        <li><strong>No location data</strong> and no sensitive data of any kind.</li>
+      </ul>
+      <p>If any of this changes in the future — for example if ads or optional accounts are added — we will update this policy and announce the change before or when it takes effect, as described in section 11.</p>
+    </section>
+
+    <section id="en-7">
+      <h2><span class="num">7</span>Sharing that happens only by your hand</h2>
+      <p>Some features work through sharing you choose via the Android share sheet. Nothing is shared unless you tap a share button:</p>
+      <ul>
+        <li><strong>Progress backup code:</strong> a code you create to save your progress and restore it on another phone. It includes your player profile (name, and the optional email or phone number if you entered one), predictions, groups and related settings — treat it as your private data and do not post it publicly.</li>
+        <li><strong>Challenge invites:</strong> invite codes and links for friends-challenge groups, shared with whomever you choose.</li>
+        <li><strong>Result images and the crash log:</strong> only if you choose to share them.</li>
+      </ul>
+    </section>
+
+    <section id="en-8">
+      <h2><span class="num">8</span>Retention, deletion and your control</h2>
+      <ul>
+        <li>Local data stays on your device until you delete it.</li>
+        <li><strong>To delete everything:</strong> Android Settings → Apps → KickOff → Storage → Clear data, or uninstall the app. Since you have no account with us, there is no account on our side to delete.</li>
+        <li>You can unlink your fantasy team inside the app at any time, and turn off notifications or the floating window in the app or Android settings.</li>
+        <li>For any question about your data, email us at the address in section 12.</li>
+      </ul>
+    </section>
+
+    <section id="en-9">
+      <h2><span class="num">9</span>Children</h2>
+      <p>KickOff is general sports content and is not directed at children under 13. Because the app collects no personal data on servers of our own, we do not knowingly collect personal data from children. If you are a parent and believe your child shared data through a backup code or challenge invite, contact us and we will help.</p>
+    </section>
+
+    <section id="en-10">
+      <h2><span class="num">10</span>Security</h2>
+      <p>The app connects to external sources over encrypted connections (HTTPS), and local data is kept in the app's private storage, which Android protects from other apps. No method of transmission or storage is 100% secure, however, so we recommend protecting your phone with a screen lock and keeping your backup code private.</p>
+    </section>
+
+    <section id="en-11">
+      <h2><span class="num">11</span>Changes to this policy</h2>
+      <p>We may update this policy when new features are added or the app's behaviour changes. When we do, we will change the effective date at the top of this page, and if the change is material — such as adding ads or accounts — we will also flag it inside the app. Continuing to use the app after an update takes effect means you accept the updated policy.</p>
+    </section>
+
+    <section id="en-12">
+      <h2><span class="num">12</span>Contact</h2>
+      <p>For any privacy question or request, write to us and we will reply:</p>
+      <div class="contact-card">
+        <div class="muted">KickOff Football</div>
+        <a class="mail" href="mailto:eng.mahmod.eg@gmail.com">eng.mahmod.eg@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wm">Kick<span class="off">Off</span></div>
+    <div id="footer-line">سياسة خصوصية تطبيق KickOff — سارية من 1 يناير 2027</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var ar = document.getElementById('lang-ar');
+  var en = document.getElementById('lang-en');
+  var btnAr = document.getElementById('btn-ar');
+  var btnEn = document.getElementById('btn-en');
+  var title = document.getElementById('page-title');
+  var effective = document.getElementById('effective-line');
+  var footer = document.getElementById('footer-line');
+
+  function setLang(lang){
+    var isAr = lang === 'ar';
+    ar.hidden = !isAr;
+    en.hidden = isAr;
+    btnAr.setAttribute('aria-pressed', isAr ? 'true' : 'false');
+    btnEn.setAttribute('aria-pressed', isAr ? 'false' : 'true');
+    document.documentElement.lang = isAr ? 'ar' : 'en';
+    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+    document.title = isAr
+      ? 'KickOff — سياسة الخصوصية | Privacy Policy'
+      : 'KickOff — Privacy Policy | سياسة الخصوصية';
+    title.textContent = isAr ? 'سياسة الخصوصية' : 'Privacy Policy';
+    effective.innerHTML = isAr
+      ? 'تاريخ السريان: <b>1 يناير 2027</b>'
+      : 'Effective date: <b>1 January 2027</b>';
+    footer.textContent = isAr
+      ? 'سياسة خصوصية تطبيق KickOff — سارية من 1 يناير 2027'
+      : 'KickOff Privacy Policy — effective 1 January 2027';
+    if (location.hash) {
+      var target = null;
+      try { target = document.querySelector(location.hash); } catch (e) { target = null; }
+      if (!target || target.offsetParent === null) window.scrollTo(0, 0);
+    }
+  }
+  btnAr.addEventListener('click', function(){ setLang('ar'); });
+  btnEn.addEventListener('click', function(){ setLang('en'); });
+  if (/[?&]lang=en\b/.test(location.search) || location.hash.indexOf('#en-') === 0) {
+    setLang('en');
+  }
+})();
+</script>
+</body>
+</html>
